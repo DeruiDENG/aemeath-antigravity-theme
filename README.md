@@ -74,6 +74,7 @@ git clone https://github.com/DeruiDENG/aemeath-theme.git "$env:USERPROFILE\.gemi
 
 ---
 
-## 致谢与声明
+## 开源协议与版权声明（License & Disclaimer）
 
-- 视觉灵感源自库洛游戏《鸣潮（Wuthering Waves）》角色 **爱弥斯（Aemeath）**，本主题为非官方同人风格 UI 主题，仅供个人学习与交流使用。
+- **开源协议**：本仓库的主题配色配置、代码与 SVG 布局结构采用 [MIT License](LICENSE) 开源，你可以自由使用、修改与二次分发。
+- **同人形象声明**：主题壁纸中的 Q 版爱弥斯形象为基于角色设定**由 AI 生成**的同人素材，MIT 协议仅适用于本仓库的主题配置与代码本身；《鸣潮（Wuthering Waves）》及角色 **爱弥斯（Aemeath）** 的名称、设定与相关形象权利均归 **库洛游戏（KURO GAMES）** 所有。本主题为非官方同人作品，仅供个人学习与交流使用。
