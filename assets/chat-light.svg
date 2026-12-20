@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Clean, smooth cosmic-indigo / ice-cyan / sakura atmospheric washes over #F0F3FA (no orbital lines) -->
+    <radialGradient id="cIndigoTopL" cx="52%" cy="16%" r="58%">
+      <stop offset="0%" stop-color="#8DA4E8" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#C2CEEE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F0F3FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cCyanLL" cx="10%" cy="28%" r="46%">
+      <stop offset="0%" stop-color="#48C8EB" stop-opacity="0.25"/>
+      <stop offset="55%" stop-color="#A4E2F5" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#F0F3FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cPinkRL" cx="90%" cy="74%" r="46%">
+      <stop offset="0%" stop-color="#F27BAE" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#F6BDD6" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#F0F3FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cGoldBLL" cx="10%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#F0C36D" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F0F3FA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .twk { animation: starTwk 5.6s ease-in-out infinite; }
+    @keyframes starTwk {
+      0%, 100% { opacity: 0.28; }
+      50% { opacity: 0.65; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .twk { animation: none; opacity: 0.4; }
+    }
+  </style>
+
+  <!-- Pure soft atmospheric color washes -->
+  <rect width="1920" height="1080" fill="url(#cIndigoTopL)"/>
+  <rect width="1920" height="1080" fill="url(#cCyanLL)"/>
+  <rect width="1920" height="1080" fill="url(#cPinkRL)"/>
+  <rect width="1920" height="1080" fill="url(#cGoldBLL)"/>
+
+  <!-- Minimal subtle 4-point star sparkles along far outer corners -->
+  <g class="twk">
+    <path d="M 164 196 L 166.8 204.2 L 175 207 L 166.8 209.8 L 164 218 L 161.2 209.8 L 153 207 L 161.2 204.2 Z" fill="#0095C7"/>
+    <path d="M 1742 184 L 1744.8 192.2 L 1753 195 L 1744.8 197.8 L 1742 206 L 1739.2 197.8 L 1731 195 L 1739.2 192.2 Z" fill="#DE4582"/>
+    <path d="M 158 830 L 160.4 837.6 L 168 840 L 160.4 842.4 L 158 850 L 155.6 842.4 L 148 840 L 155.6 837.6 Z" fill="#C98A1A"/>
+    <path d="M 1760 800 L 1762.4 807.6 L 1770 810 L 1762.4 812.4 L 1760 820 L 1757.6 812.4 L 1750 810 L 1757.6 807.6 Z" fill="#0095C7"/>
+  </g>
+</svg>
