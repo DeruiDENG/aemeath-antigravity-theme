@@ -36,14 +36,14 @@
 #### 中文提示词
 
 ```text
-请帮我安装这个 Antigravity 主题插件：https://github.com/DeruiDENG/aemeath-theme
+请帮我安装这个 Antigravity 主题插件：https://github.com/DeruiDENG/aemeath-antigravity-theme
 将仓库克隆到全局插件目录 ~/.gemini/config/plugins/aemeath-theme（Windows 为 %USERPROFILE%\.gemini\config\plugins\aemeath-theme），检查 plugin.json、themes/ 和 assets/ 完整无误后，给我提供打开插件页的链接让我点击 Apply 应用。
 ```
 
 #### English Prompt
 
 ```text
-Please install the Antigravity theme plugin from https://github.com/DeruiDENG/aemeath-theme into ~/.gemini/config/plugins/aemeath-theme (or %USERPROFILE%\.gemini\config\plugins\aemeath-theme on Windows), verify that plugin.json, themes/, and assets/ are intact, and give me the link to open the plugin page so I can click Apply.
+Please install the Antigravity theme plugin from https://github.com/DeruiDENG/aemeath-antigravity-theme into ~/.gemini/config/plugins/aemeath-theme (or %USERPROFILE%\.gemini\config\plugins\aemeath-theme on Windows), verify that plugin.json, themes/, and assets/ are intact, and give me the link to open the plugin page so I can click Apply.
 ```
 
 ---
@@ -53,13 +53,13 @@ Please install the Antigravity theme plugin from https://github.com/DeruiDENG/ae
 **macOS / Linux：**
 
 ```bash
-git clone https://github.com/DeruiDENG/aemeath-theme.git ~/.gemini/config/plugins/aemeath-theme
+git clone https://github.com/DeruiDENG/aemeath-antigravity-theme.git ~/.gemini/config/plugins/aemeath-theme
 ```
 
 **Windows (PowerShell)：**
 
 ```powershell
-git clone https://github.com/DeruiDENG/aemeath-theme.git "$env:USERPROFILE\.gemini\config\plugins\aemeath-theme"
+git clone https://github.com/DeruiDENG/aemeath-antigravity-theme.git "$env:USERPROFILE\.gemini\config\plugins\aemeath-theme"
 ```
 
 ---
