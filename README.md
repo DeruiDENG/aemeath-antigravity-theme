@@ -31,19 +31,21 @@
 
 ### 方式一：直接在 Antigravity Chatbox 输入提示词安装（推荐）
 
-打开 Antigravity 任意对话窗口，直接复制下面任意一段提示词发送给 Agent 即可自动拉取并安装插件：
+> 仅支持**本地桌面版 Antigravity App（v2.42.0+）**；若为 Antigravity Web / 远程 Agent 会话，请改用方式二在本机终端安装。
+
+在本地桌面版 Antigravity 中打开对话窗口，复制下面任意一段提示词发送给 Agent 即可自动拉取、校验并安装（或更新）插件：
 
 #### 中文提示词
 
 ```text
-请帮我安装这个 Antigravity 主题插件：https://github.com/DeruiDENG/aemeath-antigravity-theme
-将仓库克隆到全局插件目录 ~/.gemini/config/plugins/aemeath-theme（Windows 为 %USERPROFILE%\.gemini\config\plugins\aemeath-theme），检查 plugin.json、themes/ 和 assets/ 完整无误后，给我提供打开插件页的链接让我点击 Apply 应用。
+请帮我安装或更新这个 Antigravity 主题插件：https://github.com/DeruiDENG/aemeath-antigravity-theme
+放到 ~/.gemini/config/plugins/aemeath-theme（Windows 为 %USERPROFILE%\.gemini\config\plugins\aemeath-theme），校验完整性后，给我打开插件页的链接或告诉我如何点击 Apply 应用。
 ```
 
 #### English Prompt
 
 ```text
-Please install the Antigravity theme plugin from https://github.com/DeruiDENG/aemeath-antigravity-theme into ~/.gemini/config/plugins/aemeath-theme (or %USERPROFILE%\.gemini\config\plugins\aemeath-theme on Windows), verify that plugin.json, themes/, and assets/ are intact, and give me the link to open the plugin page so I can click Apply.
+Please install or update the Antigravity theme plugin from https://github.com/DeruiDENG/aemeath-antigravity-theme into ~/.gemini/config/plugins/aemeath-theme (or %USERPROFILE%\.gemini\config\plugins\aemeath-theme on Windows), verify it is intact, and give me the plugin page link or instructions to click Apply.
 ```
 
 ---
